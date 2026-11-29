@@ -9,10 +9,10 @@ A brick breaker built for Omarchy. It uses your Omarchy theme (and follows it wh
 **Easiest:** add the Arch Breaker 2 bar plugin, then click its icon and choose **Install game**:
 
 ```sh
-omarchy plugin add https://github.com/rseaver06-ui/arch-breaker-2-plugin.git --enable
+omarchy plugin add https://github.com/the-grumpymonk/arch-breaker-2-plugin.git --enable
 ```
 
-**Or by hand:** get this folder (`git clone https://github.com/rseaver06-ui/arch-breaker-2.git`), open a terminal in it and run:
+**Or by hand:** get this folder (`git clone https://github.com/the-grumpymonk/arch-breaker-2.git`), open a terminal in it and run:
 
 ```sh
 sh packaging/install.sh
@@ -94,8 +94,8 @@ Colors come from `~/.local/state/omarchy/current/theme/colors.toml` (older insta
 
 ## Feedback
 
-Found a bug or have an idea? Open an issue: https://github.com/rseaver06-ui/arch-breaker-2/issues
-Scores, questions, or want to help build online Versus? Say hello in Discussions: https://github.com/rseaver06-ui/arch-breaker-2/discussions
+Found a bug or have an idea? Open an issue: https://github.com/the-grumpymonk/arch-breaker-2/issues
+Scores, questions, or want to help build online Versus? Say hello in Discussions: https://github.com/the-grumpymonk/arch-breaker-2/discussions
 
 ## License
 

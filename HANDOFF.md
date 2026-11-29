@@ -6,7 +6,7 @@ For anyone (person or Claude) picking this up. Bug reports and ideas go in GitHu
 
 A brick breaker built for Omarchy (Arch Linux + Hyprland). Python 3 + pygame, fully offline. It follows the live Omarchy theme (all 22 stock themes checked), uses the system font and Omarchy-style menus, and installs per user with no sudo. Version 2.0.0, finished 2026-11-14.
 
-- Code and docs: `github.com/rseaver06-ui/arch-breaker-2`. Bar plugin: `github.com/rseaver06-ui/arch-breaker-2-plugin`.
+- Code and docs: `github.com/the-grumpymonk/arch-breaker-2`. Bar plugin: `github.com/the-grumpymonk/arch-breaker-2-plugin`.
 - Installed copy: `~/.local/opt/arch-breaker-2`, launcher entry "Arch Breaker 2", save at `~/.local/share/arch-breaker-2/save.json`.
 - Run from the folder without installing: `python3 -m arch_breaker2`. Install/update: `sh packaging/install.sh`. Tests: `PYTHONPATH=. uvx pytest -q` (17 pass).
 
